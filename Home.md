@@ -1,5 +1,10 @@
 Welcome to CaracalCraft!
 
+**IMPORTANT LINKS:**
+- Minecraft server: `codesoup.dev`
+- [Dynamic Map](dynmap.codesoup.dev): `dynmap.codesoup.dev`
+- [Discord server](https://discord.gg/bgbbD6XhPe)
+
 # FAQ
 
 ## How do I join the server?
