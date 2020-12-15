@@ -9,6 +9,10 @@ Welcome to CaracalCraft!
 
 Please check out the [Frequently Asked Questions](https://github.com/the-awesome-guys/CaracalCraft/wiki/FAQ) page for help joining the server.
 
+# Meet the Admins
+
+![image](https://i.imgur.com/hNSh0kG.png)
+
 # Open Source Libraries
 
 We created several open-source libraries for this server:
