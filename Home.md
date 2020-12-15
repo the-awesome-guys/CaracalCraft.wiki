@@ -17,20 +17,21 @@ You can also check out the dynamic map [here](https://dynmap.codesoup.dev).
 
 Forge is a modloader for Minecraft. You need to install it to use the mods which are required to play on CaracalCraft.
 
+0. Launch Minecraft 1.12.2. You don't need to create a world or anything, but you need to run the game at least once for the Forge installer to work.
 1. Go to the [Forge website](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.12.2.html).
 2. Download the latest installer.
 
-[image](https://i.imgur.com/i4IGYUi.png)
+![image](https://i.imgur.com/i4IGYUi.png)
 
 When you click the link, it will show you an ad. After a few seconds, a button to skip the ad and go to the download page will appear at the top-right corner of your screen
 
 3. Run the installer by double-clicking it.
 
-[image](https://i.imgur.com/7nNe49u.png)
+![image](https://i.imgur.com/7nNe49u.png)
 
 4. Make sure "install client" is selected. Then, click OK.
 
-[image](https://i.imgur.com/c40jz0I.png)
+![image](https://i.imgur.com/c40jz0I.png)
 
 # Open Source Libraries
 
