@@ -1,5 +1,3 @@
-# Command Reference
-
 Parameters in `[brackets]` are optional, while ones in `<angled brackets>` are mandatory.
 
 ## setspawn
