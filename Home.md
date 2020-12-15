@@ -13,7 +13,7 @@ Once you have installed the mods, you can join the Minecraft server. Its hostnam
 
 You can also check out the dynamic map [here](https://dynmap.codesoup.dev).
 
-### How do I install Forge?
+## How do I install Forge?
 
 Forge is a modloader for Minecraft. You need to install it to use the mods which are required to play on CaracalCraft.
 
@@ -35,7 +35,7 @@ When you click the link, it will show you an ad. After a few seconds, a button t
 
 6. Go to your regular Minecraft launcher, and launch Forge 1.12.2. This will 
 
-### How do I install the mods?
+## How do I install the mods?
 
 1. On Windows, press the Windows key and R at the same time. Type in `%appdata%\.minecraft\mods`.
 
