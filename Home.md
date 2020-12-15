@@ -13,25 +13,35 @@ Once you have installed the mods, you can join the Minecraft server. Its hostnam
 
 You can also check out the dynamic map [here](https://dynmap.codesoup.dev).
 
-### How do I install Forge/the mods?
+### How do I install Forge?
 
 Forge is a modloader for Minecraft. You need to install it to use the mods which are required to play on CaracalCraft.
 
-0. Launch Minecraft 1.12.2. You don't need to create a world or anything, but you need to run the game at least once for the Forge installer to work.
-1. Go to the [Forge website](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.12.2.html).
-2. Download the latest installer.
+1. Launch Minecraft 1.12.2. You don't need to create a world or anything, but you need to run the game at least once for the Forge installer to work.
+2. Go to the [Forge website](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.12.2.html).
+3. Download the latest installer.
 
 ![image](https://i.imgur.com/i4IGYUi.png)
 
 When you click the link, it will show you an ad. After a few seconds, a button to skip the ad and go to the download page will appear at the top-right corner of your screen
 
-3. Run the installer by double-clicking it.
+4. Run the installer by double-clicking it.
 
 ![image](https://i.imgur.com/7nNe49u.png)
 
-4. Make sure "install client" is selected. Then, click OK.
+5. Make sure "install client" is selected. Then, click OK.
 
 ![image](https://i.imgur.com/c40jz0I.png)
+
+6. Go to your regular Minecraft launcher, and launch Forge 1.12.2. This will 
+
+### How do I install the mods?
+
+1. On Windows, press the Windows key and R at the same time. Type in `%appdata%\.minecraft\mods`.
+
+2. [Download the mods.](https://github.com/the-awesome-guys/CaracalCraft/blob/master/server_mods.zip).
+
+3. Extract the ZIP you downloaded into the `mods` folder you opened in step 1. By the end, the JAR files should all be directly in the `mods` folder.
 
 # Open Source Libraries
 
