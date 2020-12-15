@@ -11,7 +11,7 @@ Before joining, make sure you install the [essential mods](bogus). You will also
 
 Once you have installed the mods, you can join the Minecraft server. Its hostname is `codesoup.dev`. We strongly recommend joining our [Discord server](https://discord.gg/bgbbD6XhPe) to stay up to date on server events, as well as chat or coordinate with other players.
 
-You can also check out the dynamic map [here](dynmap.codesoup.dev).
+You can also check out the dynamic map [here](https://dynmap.codesoup.dev).
 
 ### How do I install Forge?
 
