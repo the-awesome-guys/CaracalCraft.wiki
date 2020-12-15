@@ -16,3 +16,12 @@ You can also check out the dynamic map [here](https://dynmap.codesoup.dev).
 ### How do I install Forge?
 
 TODO
+
+# Open Source Libraries
+
+We created several open-source libraries for this server:
+
+* [MCWebSocket](https://github.com/adrian154/MCWebSocketPlugin)
+* [MCWebConsole] (https://github.com/adrian154/MCWebConsole)
+
+If you are interested in this sort of thing, [check out my GitHub!](https://github.com/adrian154)
