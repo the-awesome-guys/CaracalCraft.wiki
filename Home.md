@@ -4,7 +4,7 @@ Welcome to CaracalCraft!
 
 ## How do I join the server?
 
-Before joining, make sure you install the [essential mods](bogus). You will also need to install Forge 1.12.2, since that is the version which our server is running on. There are also a few optional but highly recommended mods:
+Before joining, make sure you install the essential mods. You will also need to install Forge 1.12.2, since that is the version which our server is running on. There are also a few optional but highly recommended mods:
 
 * **JustEnoughItems**: a mod that allows you to search for a block/item as well as its crafting recipe.
 * **OptiFine**: a performance-enhancing mod. Highly recommended if your computer's specs are not very good.
@@ -13,7 +13,7 @@ Once you have installed the mods, you can join the Minecraft server. Its hostnam
 
 You can also check out the dynamic map [here](https://dynmap.codesoup.dev).
 
-### How do I install Forge?
+### How do I install Forge/the mods?
 
 Forge is a modloader for Minecraft. You need to install it to use the mods which are required to play on CaracalCraft.
 
