@@ -53,6 +53,6 @@ When you click the link, it will show you an ad. After a few seconds, a button t
 We created several open-source libraries for this server:
 
 * [MCWebSocket](https://github.com/adrian154/MCWebSocketPlugin)
-* [MCWebConsole] (https://github.com/adrian154/MCWebConsole)
+* [MCWebConsole](https://github.com/adrian154/MCWebConsole)
 
 If you are interested in this sort of thing, [check out my GitHub!](https://github.com/adrian154)
