@@ -15,7 +15,7 @@ Please check out the [Frequently Asked Questions](https://github.com/the-awesome
 
 # Open Source Libraries
 
-Many of the tools which we created to power and administer the server are open source:
+We open-sourced many of the tools we created to run and manage the server:
 
 * [CustomMod](https://github.com/adrian154/CustomMod)
 * [MCWebSocket](https://github.com/adrian154/MCWebSocketPlugin)
