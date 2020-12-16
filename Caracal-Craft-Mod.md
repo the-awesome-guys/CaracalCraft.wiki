@@ -1,3 +1,4 @@
 * [Blocks]()
+* [Items]()
 * [Food]()
 * [Enchantments]()
