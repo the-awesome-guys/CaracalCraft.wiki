@@ -4,3 +4,7 @@
 * [Command Reference](https://github.com/the-awesome-guys/CaracalCraft/wiki/Command-Reference)
 
 ## Content Mod Pages
+* [Items](https://github.com/the-awesome-guys/CaracalCraft/wiki/Items)
+* [Blocks](https://github.com/the-awesome-guys/CaracalCraft/wiki/Blocks)
+* [Food](https://github.com/the-awesome-guys/CaracalCraft/wiki/Food)
+* [Enchantments](https://github.com/the-awesome-guys/CaracalCraft/wiki/Enchantments)
