@@ -1,3 +1,3 @@
-* Blocks
-* Food
-* Enchantments
+* [Blocks]()
+* [Food]()
+* [Enchantments]()
