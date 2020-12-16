@@ -1,5 +1,11 @@
 # Guano
-When you kill bats, they drop 1-2 guano. Guano can be used to make saltpeter. 
+### Obtaining
+When you kill bats, they drop 1-2 guano. 
+### Usage
+Guano can be used to make saltpeter. 
 
 # Saltpeter
-Saltpeter is made by smelting guano. You can then craft gunpowder like this: PUT IMAGE HERE LATER
+### Obtaining
+Saltpeter is made by smelting guano. 
+### Usage
+You can craft gunpowder with saltpeter like this: PUT IMAGE HERE
