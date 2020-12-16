@@ -5,6 +5,8 @@ Before joining, make sure you install the essential mods. You will also need to 
 
 * **JustEnoughItems**: a mod that allows you to search for a block/item as well as its crafting recipe.
 * **OptiFine**: a performance-enhancing mod. Highly recommended if your computer's specs are not very good.
+* **Xaero's Minimap**: a minimap mod that shows you your immediate surroundings. 
+* **Xaero's Worldmap**: an extension to Xaero's Minimap that allows you to bring up a world map. 
 
 Once you have installed the mods, you can join the Minecraft server. Its hostname is `codesoup.dev`. You should also join our [Discord server](https://discord.gg/bgbbD6XhPe) to stay up to date on server events, as well as chat or coordinate with other players.
 
