@@ -8,4 +8,5 @@ Guano can be used to make saltpeter.
 ### Obtaining
 Saltpeter is made by smelting guano. 
 ### Usage
-You can craft gunpowder with saltpeter like this: PUT IMAGE HERE
+You can craft gunpowder with saltpeter like this:  
+![](https://cdn.discordapp.com/attachments/789603345265721444/789604885469069362/unknown.png)
