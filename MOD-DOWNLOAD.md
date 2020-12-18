@@ -1,1 +1,1 @@
-# [CLICK HERE!](https://github.com/the-awesome-guys/CaracalCraft/blob/master/server_mods.zip)
+# [CLICK HERE!](https://github.com/the-awesome-guys/CaracalCraft/raw/master/server_mods.zip)
