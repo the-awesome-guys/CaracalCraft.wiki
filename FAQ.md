@@ -38,6 +38,6 @@ When you click the link, it will show you an ad. After a few seconds, a button t
 
 1. On Windows, press the Windows key and R at the same time. Type in `%appdata%\.minecraft\mods`.
 
-2. [Download the mods.](https://github.com/the-awesome-guys/CaracalCraft/blob/master/server_mods.zip).
+2. [Download the required mods.](https://drive.google.com/drive/folders/1i1Zmtfz12cowexlbj2cUClM4CW5-PkfG?usp=sharing).
 
 3. Extract the ZIP you downloaded into the `mods` folder you opened in step 1. By the end, the JAR files should all be directly in the `mods` folder.
