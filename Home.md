@@ -4,7 +4,7 @@ Welcome to CaracalCraft!
 - Minecraft server: `codesoup.dev`
 - [Dynamic Map](dynmap.codesoup.dev): `https://dynmap.codesoup.dev`
 - [Discord server](https://discord.gg/bgbbD6XhPe)
-- [Mod List](https://drive.google.com/drive/folders/1i1Zmtfz12cowexlbj2cUClM4CW5-PkfG?usp=sharing) **<-- These are required to join the server!**
+- [Mod List](https://github.com/the-awesome-guys/CaracalCraft/wiki/MOD-DOWNLOAD) **<-- These are required to join the server!**
 
 # How to Join
 
