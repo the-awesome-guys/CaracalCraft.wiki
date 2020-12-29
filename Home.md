@@ -12,7 +12,7 @@ Please check out the [Frequently Asked Questions](https://github.com/the-awesome
 
 # Meet the Admins
 
-![image](https://i.imgur.com/hNSh0kG.png)
+![image](https://cdn.discordapp.com/attachments/760959965690855457/793364508659286076/unknown.png)
 
 # Open Source Libraries
 
