@@ -22,3 +22,9 @@ You can right click the Experience Compressor in your hand, and it will store 1 
 Experience Cubes are obtained by right clicking with an Experience Compressor in your hand. 
 ### Usage
 You can consume the Experience Cube by right clicking it in your hand, and it will replenish 1 level of your experience. 
+
+# Dynamite
+### Obtaining
+Dynamite is crafted by putting 3x3 explosive charges (from Ancient Warfare 2) in a crafting table. 
+### Usage
+You can craft TNT by putting 3x3 dynamite in a crafting table. This is the only way to obtain TNT.
