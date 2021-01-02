@@ -15,3 +15,9 @@ They are more blast resistant and are harder to break than normal cobblestone.
 ![](https://cdn.discordapp.com/attachments/789603345265721444/793380419990454272/unknown.png)
 ### Usage
 Stepping on a launcher block will launch you vertically into the air.
+
+# Blastproof Glass
+### Obtaining
+You can make blastproof glass by putting 1 iron ingot in the middle of the crafting table and surrounding it with glass blocks.
+### Usage
+Blastproof glass is more blast resistant than normal blocks.
