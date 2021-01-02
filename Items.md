@@ -15,7 +15,7 @@ You can craft gunpowder with saltpeter and charcoal like this:
 ### Obtaining
 ![](https://cdn.discordapp.com/attachments/789603345265721444/793375859876298782/unknown.png)
 ### Usage
-You can right click the Experience Compressor in your hand, and it will store 1 level of your experience in an Experience Cube.
+You can right click the Experience Compressor in your hand, and it will store all of your levels into Experience Cubes and consume the Experience Compressor.
 
 # Experience Cube
 ### Obtaining
